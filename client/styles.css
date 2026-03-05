@@ -1,0 +1,29 @@
+* { box-sizing: border-box; font-family: system-ui, Arial; }
+body { margin: 0; background: #0f0f12; color: #eaeaf2; }
+#app { max-width: 1100px; margin: 0 auto; padding: 16px; }
+
+.topbar { display:flex; justify-content: space-between; align-items:center; padding: 10px 12px; background:#16161d; border:1px solid #2a2a36; border-radius: 10px; }
+.brand { font-weight: 800; letter-spacing: .5px; }
+.status { display:flex; gap:10px; align-items:center; }
+.pill { padding: 4px 10px; border:1px solid #2a2a36; border-radius: 999px; background:#121219; }
+
+.screen { display:none; padding: 12px 0; }
+h1 { margin: 14px 0; }
+h2 { margin: 0 0 10px 0; font-size: 16px; }
+
+.panel { padding: 12px; margin: 10px 0; background:#16161d; border:1px solid #2a2a36; border-radius: 12px; }
+button { padding: 10px 12px; border-radius: 10px; border:1px solid #2a2a36; background:#222233; color:#eaeaf2; cursor:pointer; margin: 4px 6px 4px 0; }
+button:hover { filter: brightness(1.1); }
+input { padding: 8px; border-radius: 8px; border:1px solid #2a2a36; background:#101018; color:#eaeaf2; }
+
+.grid2 { display:grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.muted { opacity: .8; }
+
+.row { display:flex; justify-content: space-between; align-items:center; padding: 8px; border:1px solid #2a2a36; border-radius: 10px; margin: 6px 0; background:#121219; gap: 10px; }
+.row small { opacity: .8; }
+.row .actions { display:flex; gap: 8px; align-items:center; }
+
+.statsRow { display:flex; justify-content: space-between; align-items:center; padding: 10px; border:1px solid #2a2a36; border-radius: 12px; margin: 8px 0; background:#121219; }
+.statsRow b { font-size: 16px; }
+
+.sellBox { margin-top: 10px; padding: 10px; border:1px dashed #2a2a36; border-radius: 12px; }

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tarayıcı Oyunu - Test</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">Oyun Test</div>
+      <div class="status">
+        <span id="dayLabel">Gün: 1</span>
+        <span id="discountLabel" class="pill">İndirim Yok</span>
+        <span id="moneyLabel">Para: 0</span>
+      </div>
+    </header>
+
+    <!-- MENU -->
+    <section data-screen="menu" class="screen">
+      <h1>Menü</h1>
+      <div class="panel">
+        <button id="btnStats">Karakter Özellikleri</button>
+        <button id="btnVs">VS</button>
+        <button id="btnMarket">Market</button>
+      </div>
+
+      <div class="panel">
+        <label>İsim: <input id="nameInput" maxlength="20" placeholder="Oyuncu adı"></label>
+        <button id="btnSetName">Kaydet</button>
+        <div id="netInfo" class="muted"></div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section data-screen="stats" class="screen">
+      <h1>Karakter Özellikleri</h1>
+      <div class="panel">
+        <div>Seviye: <b id="lvlLabel">1</b> | XP: <b id="xpLabel">0</b></div>
+        <div>Puan: <b id="spLabel">0</b></div>
+        <button id="btnGainLevel">Test: Seviye Atla (+1 puan)</button>
+      </div>
+
+      <div class="panel" id="statsGrid"></div>
+
+      <div class="panel">
+        <button id="btnBackFromStats">Geri</button>
+      </div>
+    </section>
+
+    <!-- MARKET -->
+    <section data-screen="market" class="screen">
+      <h1>Market</h1>
+      <div class="grid2">
+        <div class="panel">
+          <h2>Satın Al</h2>
+          <div id="buyList"></div>
+        </div>
+
+        <div class="panel">
+          <h2>Sat (Toplu)</h2>
+          <div id="sellList"></div>
+          <div class="sellBox">
+            <div>Seçili ürün: <b id="sellSelected">Yok</b></div>
+            <div>
+              Miktar:
+              <input id="sellQty" type="number" min="1" step="1" value="1" />
+              / <span id="sellMax">0</span>
+            </div>
+            <div>Toplam: <b id="sellTotal">0</b></div>
+            <button id="btnSellConfirm">Sat</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <button id="btnNextDay">Test: 1 Gün İlerle</button>
+        <button id="btnBackFromMarket">Geri</button>
+      </div>
+    </section>
+
+    <!-- VS -->
+    <section data-screen="vs" class="screen">
+      <h1>VS</h1>
+
+      <div class="grid2">
+        <div class="panel">
+          <h2>Odalar</h2>
+          <button id="btnVsRefresh">Yenile</button>
+          <button id="btnVsCreate">Oda Oluştur</button>
+          <div id="roomList"></div>
+        </div>
+
+        <div class="panel">
+          <h2>Oda / Lobby</h2>
+          <div id="roomPanel" class="muted">Odaya girince burada görünecek.</div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <button id="btnBackFromVs">Geri</button>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
